@@ -1,0 +1,24 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+          {
+            "name": "Attach: Your own server",
+            "type": "al",
+            "request": "launch",
+            "environmentType": "Sandbox",
+            "server": "https://bcserver",
+            "serverInstance": "BC",
+            "authentication": "UserPassword",
+            "startupObjectId": 50100,
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "breakOnRecordWrite": "None",
+            "enableSqlInformationDebugger": true,
+            "enableLongRunningSqlStatements": true,
+            "longRunningSqlStatementsThreshold": 500,
+            "numberOfSqlStatements": 10,
+            "tenant": "default",
+            "schemaUpdateMode": "ForceSync"
+          }
+    ]
+}
